@@ -1,7 +1,16 @@
+import { Routes,Route } from "react-router";
+import NotesPage from "./pages/NotesPage.tsx";
+import NotebooksPage from "./pages/NotebooksPage.tsx";
+import AppLayout from "./layouts/AppLayout.tsx";
+
 function App() {
-  return <div className="bg-background">
-    <h1 className="text-3xl font-bold ">NoteFlow</h1>
-    </div>
+  return(
+    <Routes>
+      <Route element={<AppLayout/>}>
+      <Route index element={<NotesPage />} />
+      <Route path="/notebooks" element={<NotebooksPage />} /></Route>
+    </Routes>
+  );
 }
 
 export default App;
