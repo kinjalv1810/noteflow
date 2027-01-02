@@ -1,10 +1,12 @@
 @import "tailwindcss";
 
 @theme {
+  --font-sans: "Inter Variable", sans-serif;
   --color-primary: #635bff;
   --color-background: #f8f9fc;
   --color-surface: #ffffff;
   --color-text: #171923;
   --color-muted: #656d7e;
   --color-border: #e9eaf0;
+  --color-danger:#C2353F;
 }

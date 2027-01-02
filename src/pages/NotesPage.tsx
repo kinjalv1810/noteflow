@@ -1,8 +1,17 @@
+import type { Note } from "../types";
+import NoteCard from "../components/NoteCard";
+
+const note: Note = {
+    id: "1",
+    title: "React Learning",
+    content: "Learning TypeScript and React.",
+    category: "Learning",
+    updatedAt: "2026-12-27"
+};
+
 function NotesPage() {
   return (
-    <div className="">
-      <h1 className="text-3xl font-bold">NotesPage</h1>
-    </div>
+   <NoteCard note={note} />
   );
 }
 
